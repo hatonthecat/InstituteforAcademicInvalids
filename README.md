@@ -16,3 +16,8 @@ Lateral Thinking/Weaving
 https://en.wikipedia.org/wiki/Edward_de_Bono
 
 https://drive.google.com/file/d/1uo-3_FNWzGZGRxF9eLLx7huCf6lPIS7Z/view
+
+Hedge Schools
+---
+
+They actually existed at one point: https://en.wikipedia.org/wiki/Hedge_school
